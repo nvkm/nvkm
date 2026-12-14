@@ -1,56 +1,75 @@
-### Konnichiwa 👋
+### Konnichiwa!
 
-I'm Naveen Kumar — an SRE / DevOps Engineer focused on building reliable, scalable cloud infrastructure and automation-first platforms.
-
----
-
-## 🚀 About Me
-
-- 🔭 Currently working on Cloud Infrastructure, CI/CD, and Platform Reliability  
-- 🌱 Learning advanced SRE practices, Kubernetes scaling, and cloud security  
-- 👯 Looking to collaborate on DevOps tools, automation frameworks, and cloud-native projects  
-- 🤔 Exploring cost optimization and performance engineering in cloud environments  
-- 💬 Ask me about AWS, Terraform, CI/CD, Docker, Observability, and SRE practices  
-- 📫 How to reach me: LinkedIn / GitHub Issues / Email  
-- ⚡ Fun fact: I enjoy automating repetitive tasks and breaking systems (only to make them stronger 😄)
+I'm Naveen Kumar — a Software Engineer focused on building AI agents, automation systems, backend services and Rust-based desktop applications.
 
 ---
 
-## 🛠 Tech Stack
+## About Me
+
+- Building Agentic AI applications and intelligent automation workflows.
+- Developing desktop applications using Rust, Tauri and React.
+- Exploring LLM orchestration, context engineering, RAG and model optimization.
+- Developing scalable backend services using Python and FastAPI.
+- Interested in cloud-native architecture and infrastructure automation.
+- Open to collaborating on AI, Rust and open-source projects.
+
+---
+
+## Tech Stack
+
+**Languages**
+- Python, Rust, JavaScript, SQL, Java
+
+**Agentic AI & Automation**
+- Claude Agent SDK, LangChain Deep Agents
+- OpenAI, AWS Bedrock
+- RAG, Tool Calling, Embeddings
+- n8n, Workflow Automation
+
+**Application Development**
+- Tauri, React, React Flow
+- FastAPI, REST APIs, SSE
+- Spring Boot
+- PostgreSQL, MySQL
 
 **Cloud & Infrastructure**
-- AWS (ECR, ECS, Lambda, API Gateway, IAM, Cognito, DynamoDB)
-- Terraform (Infrastructure as Code)
-
-**DevOps & SRE**
-- GitHub Actions (CI/CD Automation)
-- Docker & Containerization
+- AWS, Terraform
+- Docker, Kubernetes
+- GitHub Actions, Jenkins
+- AWS ECS, IAM, CloudWatch
 - Linux & Shell Scripting
-- Monitoring & Reliability Practices
-
-**Development**
-- Node.js
-- REST APIs
-- Automation Scripts
 
 ---
 
-## 📜 Certifications
+## Projects
 
-- 🟠 AWS Certified Solutions Architect – Associate (SAA)  
-👉 https://www.credly.com/badges/acc542bf-7570-4478-b004-66e32ddc5d9a  
+**Maybe** — Exploring how smaller language models can accomplish complex tasks through effective steering and agent orchestration.
 
-- Microsoft Learn Credentials  
-👉 https://learn.microsoft.com/en-us/users/naveenkumarchandrasekar-8788/credentials/95cd4585e734a4cd  
+**DeepChat** — A Rust/Tauri-based desktop application for document interaction using local LLMs and agentic workflows.
 
----
-
-## 📌 Current Focus
-
-✔ Building secure cloud-native architectures  
-✔ Implementing SRE best practices  
-✔ Automating deployments and infrastructure  
-✔ Improving system reliability and observability  
+**Network Log Recorder** — A browser extension for capturing and recording network requests.
 
 ---
 
+## Certifications
+
+- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/acc542bf-7570-4478-b004-66e32ddc5d9a)
+- [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/users/naveenkumarchandrasekar-8788/credentials/95cd4585e734a4cd)
+
+---
+
+## Current Focus
+
+- Agentic AI and autonomous workflows
+- Python automation and backend engineering
+- Rust and Tauri application development
+- LLM context management and evaluation
+- Reliable and scalable AI infrastructure
+
+---
+
+## Connect With Me
+
+- [LinkedIn](https://linkedin.com/in/nvkm)
+- [GitHub](https://github.com/nvkm)
+- [Email](mailto:c.naveenkumar74@gmail.com)
